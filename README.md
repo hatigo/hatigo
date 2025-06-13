@@ -1,6 +1,6 @@
 ### Eae galera, Eu sou Thiago Ferreira 👋
 
-- 🧑🏻‍💻 Sou Desenvolvedor FullStack HTML | CSS | JavaScript | React | Node js | PostgreSQL | Fluig
+- 🧑🏻‍💻 Sou Desenvolvedor FullStack HTML | CSS | JavaScript | React | Node js | PostgreSQL | Fluig | n8n
 - Contato: 📧 thiagoferreira.dev.br@gmail.com 
   
 
