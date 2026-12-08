@@ -1,9 +1,16 @@
 ### Hi, I'm Thiago Ferreira 👋
 
-- 🧑🏻‍💻 Full-Stack Developer | Supabase, PostgreSQL, AI Automation & API Integrations
+- 🧑🏻‍💻 Full-Stack Developer | AI Automation & API Integrations
 - I help businesses turn manual, repetitive processes into fast, reliable digital workflows — full-stack development, process automation, and AI agents.
-- Currently System Analyst at Grupo Strategi, and building Elion Labs.
+- Currently System Analyst at Grupo Strategi.
 - Contact: 📧 thiagoferreira.dev.br@gmail.com
+
+**Tech & Skills:**
+- Languages: TypeScript, JavaScript, HTML, CSS, SQL, Python
+- Frontend: React, Vue.js, Tailwind CSS, jQuery
+- Backend & Data: Node.js, Supabase, PostgreSQL, REST APIs
+- Automation & Process: n8n, Fluig, BPMN, TOTVS RM
+- Tools & Practices: Docker, Git, GitHub, Linux, Scrum
 
 <div style="display: inline_block"><br>
   <img align="center" alt="hatigo-TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
@@ -11,7 +18,10 @@
   <img align="center" alt="hatigo-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="hatigo-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="hatigo-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+  <img align="center" alt="hatigo-Vue" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg">
   <img align="center" alt="hatigo-Node" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+  <img align="center" alt="hatigo-Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
+  <img align="center" alt="hatigo-Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
   <img align="center" alt="hatigo-PostgreSQL" height="30" width="120" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
   <img align="center" alt="hatigo-Supabase" height="30" width="120" src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white">
 </div>
